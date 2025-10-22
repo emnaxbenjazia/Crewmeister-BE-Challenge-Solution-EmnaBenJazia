@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "bundesbank.api.url",
+  "type": "java.lang.String",
+  "description": "A description for 'bundesbank.api.url'"
+}]}
